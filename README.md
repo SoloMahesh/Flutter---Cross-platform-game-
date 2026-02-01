@@ -121,4 +121,4 @@ The game uses **procedural art** by default (code-drawn graphics). To use real a
 *   **Settings**: Toggle Music & SFX in the Main Menu.
 
 ---
-*Created by Gemini Agent.*
+*Created by Solo Mahesh.*
